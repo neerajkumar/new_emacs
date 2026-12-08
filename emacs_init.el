@@ -1,3 +1,7 @@
+(add-to-list 'image-types 'svg)
+(setq inhibit-startup-screen t)
+(setq byte-compile-warnings '(not obsolete cl-functions))
+
 (set-cursor-color "red")
 ;;(require "rvm")
 
@@ -51,6 +55,7 @@
 (require 'rjsx-mode)
 
 (require 'package)
+
 
 ;; If you want to use latest version
 (add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/"))
@@ -171,30 +176,25 @@
  '(ac-candidate-limit 5)
  '(ac-menu-height 5)
  '(ac-sources
-   (quote
-    (ac-source-yasnippet ac-source-imenu ac-source-abbrev ac-source-words-in-buffer ac-source-files-in-current-dir ac-source-filename)) t)
+   '(ac-source-yasnippet ac-source-imenu ac-source-abbrev ac-source-words-in-buffer ac-source-files-in-current-dir ac-source-filename) t)
  '(display-time-mode t)
  '(ecb-layout-window-sizes nil)
  '(ecb-options-version "2.40")
- '(ecb-primary-secondary-mouse-buttons (quote mouse-1--mouse-2))
- '(ecb-show-sources-in-directories-buffer
-   (quote
-    ("left7" "left13" "left14" "left15" "fav2" "code4" "code")))
+ '(ecb-primary-secondary-mouse-buttons 'mouse-1--mouse-2)
+ '(ecb-show-sources-in-directories-buffer '("left7" "left13" "left14" "left15" "fav2" "code4" "code"))
  '(ecb-source-path
-   (quote
-    ("/Users/hemant/checkout/solaro" "/Users/hemant/rails_yard/actively")))
+   '("/Users/hemant/checkout/solaro" "/Users/hemant/rails_yard/actively"))
  '(ecb-tip-of-the-day nil)
  '(fill-column 100)
  '(js2-bounce-indent-p t)
- '(package-selected-packages (quote (auto-complete)))
+ '(package-selected-packages '(cl-format auto-complete))
  '(rng-nxml-auto-validate-flag nil)
  '(shell-pop-default-directory "/Users/neerajkumar/git")
  '(shell-pop-full-span t)
  '(shell-pop-shell-type
-   (quote
-    ("ansi-term" "*ansi-term*"
+   '("ansi-term" "*ansi-term*"
      (lambda nil
-       (ansi-term shell-pop-term-shell)))))
+       (ansi-term shell-pop-term-shell))))
  '(shell-pop-term-shell "/bin/zsh")
  '(shell-pop-universal-key "C-t")
  '(shell-pop-window-position "right")
