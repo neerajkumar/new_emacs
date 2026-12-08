@@ -16,9 +16,6 @@
 [submodule "el-get"]
 	path = el-get
 	url = git@github.com:dimitri/el-get.git
-[submodule "js2-mode"]
-	path = js2-mode
-	url = git@github.com:mooz/js2-mode.git
 [submodule "jsx-mode.el"]
 	path = jsx-mode.el
 	url = git@github.com:jsx/jsx-mode.el.git
@@ -37,3 +34,15 @@
 [submodule "nodejs-repl.el"]
 	path = nodejs-repl.el
 	url = git@github.com:abicky/nodejs-repl.el.git
+[submodule "js2-mode"]
+	path = js2-mode
+	url = git@github.com:mooz/js2-mode.git
+[submodule "auto-complete"]
+	path = auto-complete
+	url = git@github.com:auto-complete/auto-complete.git
+[submodule "popup-el"]
+	path = popup-el
+	url = git@github.com:auto-complete/popup-el.git
+[submodule "rspec-mode"]
+	path = rspec-mode
+	url = git@github.com:pezra/rspec-mode.git

@@ -60,6 +60,7 @@
 (add-to-list 'package-archives '("melpa-stable" . "https://stable.melpa.org/packages/"))
 (package-initialize)
 
+(add-to-list 'load-path "~/new_emacs/auto-complete")
 (require 'auto-complete)
 
 (add-to-list 'auto-mode-alist '("\.feature$" . feature-mode))
@@ -153,7 +154,7 @@
 
 ;;(rvm-use-default)
 ;;(rvm-use "ruby-2.5.1" "global")
-(rvm-use "ruby-2.6.6" "global")
+(rvm-use "ruby-3.2.2" "global")
 (toggle-debug-on-error)
 (setq debug-on-error nil)
 
